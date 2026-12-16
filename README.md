@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://rhodesislandmosaic.github.io/"><img src="./critical-phase-transition.jpg" alt="Critical Phase Transition fading into a mosaic of Arknights skill icons" width="100%"></a>
+<a href="https://rhodesislandmosaic.github.io/"><img src="./banner.jpg" alt="Critical Phase Transition fading into a mosaic of Arknights skill icons" width="100%"></a>
 
 # Rhodes Island Mosaic
 
