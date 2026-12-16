@@ -1,8 +1,10 @@
 <div align="center">
 
+<a href="https://rhodesislandmosaic.github.io/"><img src="./critical-phase-transition.jpg" alt="Critical Phase Transition fading into a mosaic of Arknights skill icons" width="100%"></a>
+
 # Rhodes Island Mosaic
 
-A photomosaic algorithm built from **1,328 Arknights operator skill icons**.
+Turn any image into a mosaic built from **1,328 Arknights skill icons**.
 
 **[Open Rhodes Island Mosaic](https://rhodesislandmosaic.github.io/)** · [Alternate site](https://rhodes-island-skill-mosaic.cheerfulhyacinth8.chatgpt.site) · [How it works](#how-it-works)
 
@@ -12,12 +14,12 @@ A photomosaic algorithm built from **1,328 Arknights operator skill icons**.
 
 ---
 
-Rhodes Island Mosaic recreates an image one skill icon at a time. Zoom out to see the illustration, then hover over a tile to find out which icon the tool chose. Each visit starts with one of five official illustrations, so you can explore both modes before opening your own image.
+Rhodes Island Mosaic recreates an image one skill icon at a time. Zoom out to see the illustration, then hover over a tile to find out which icon the tool chose. Each visit starts with one of five official wallpapers, so you can explore both modes before opening your own image.
 
 ## Make Your First Mosaic
 
 1. Select **Open Image** or try the wallpaper already on screen.
-2. Increase the Tiles Across count for finer detail or lower it to make individual icons easier to recognise.
+2. Start with **200 Tiles Across**. Increase the count for finer detail or lower it to make individual icons easier to recognise.
 3. Choose **Authentic** or **Enhanced**. Use **Compare with Original** to reveal the source image from either side.
 4. Select **Export Image**, choose a format and size, then click **Prepare Image**. Once the file is ready, select **Download**.
 
